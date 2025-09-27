@@ -1,0 +1,552 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\commands\\handlers\\plans\\addusertoplanprocedurecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\commands\\handlers\\plans\\addusertoplanprocedurecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\controllers\\plancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\controllers\\plancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\controllers\\procedurescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\controllers\\procedurescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\commands\\handlers\\plans\\addproceduretoplancommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\commands\\handlers\\plans\\addproceduretoplancommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\commands\\addusertoplanprocedurecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\commands\\addusertoplanprocedurecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\controllers\\planprocedurecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\controllers\\planprocedurecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\rlcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\rlcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\datamodels\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\datamodels\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\datamodels\\planprocedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\datamodels\\planprocedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\commands\\handlers\\plans\\createplancommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\commands\\handlers\\plans\\createplancommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\migrations\\20221104223822_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\migrations\\20221104223822_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\migrations\\20250927130442_initialcreates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\migrations\\20250927130442_initialcreates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\javij\\AppData\\Local\\SourceServer\\bf0d889fbdd18bb7f531b3022eddd58e54c87892647e70bd3898c3830b53e581\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\javij\\AppData\\Local\\SourceServer\\2cdd3751fd0be53195dd205842ecc475a8f5a4afd9eb8d881112754bf1ba82d9\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\datamodels\\userplanprocedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\datamodels\\userplanprocedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\commands\\addproceduretoplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\commands\\addproceduretoplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\commands\\createplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\commands\\createplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\datamodels\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\datamodels\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\datamodels\\procedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\datamodels\\procedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\datamodels\\common\\ichangetrackable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\datamodels\\common\\ichangetrackable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\migrations.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\migrations.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\migrations\\rlcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\migrations\\rlcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\migrations\\20221104223822_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\migrations\\20221104223822_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{065B0248-A3CA-43CC-960C-D22017816A82}|RL.Backend.UnitTests\\RL.Backend.UnitTests.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend.unittests\\dbcontexthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{065B0248-A3CA-43CC-960C-D22017816A82}|RL.Backend.UnitTests\\RL.Backend.UnitTests.csproj|solutionrelative:rl.backend.unittests\\dbcontexthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\procedureseeddata.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\procedureseeddata.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\enablequeryfiler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\enablequeryfiler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.backend\\rl.backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8ABC75AA-12EA-4182-813B-E4A37144AB37}|RL.Backend\\RL.Backend.csproj|solutionrelative:rl.backend\\rl.backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|c:\\users\\javij\\oec assignment\\se-assignment\\interview\\rl.data\\migrations\\20230324214703_insertprocedures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B784A5FD-3BEF-4EA5-AE89-A69BFC0EE71B}|RL.Data\\RL.Data.csproj|solutionrelative:rl.data\\migrations\\20230324214703_insertprocedures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "RL.Backend\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "RL.Backend\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T09:21:57.254Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Program.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\Program.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Program.cs",
+              "RelativeToolTip": "RL.Backend\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAMwBYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:19:26.425Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddProcedureToPlanCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\Handlers\\Plans\\AddProcedureToPlanCommandHandler.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\Commands\\Handlers\\Plans\\AddProcedureToPlanCommandHandler.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\Handlers\\Plans\\AddProcedureToPlanCommandHandler.cs",
+              "RelativeToolTip": "RL.Backend\\Commands\\Handlers\\Plans\\AddProcedureToPlanCommandHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIA/wC8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:19:04.409Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlanController.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Controllers\\PlanController.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\Controllers\\PlanController.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Controllers\\PlanController.cs",
+              "RelativeToolTip": "RL.Backend\\Controllers\\PlanController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwDsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:18:03.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProceduresController.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Controllers\\ProceduresController.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\Controllers\\ProceduresController.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Controllers\\ProceduresController.cs",
+              "RelativeToolTip": "RL.Backend\\Controllers\\ProceduresController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:25:20.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RLContext.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\RLContext.cs",
+              "RelativeDocumentMoniker": "RL.Data\\RLContext.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\RLContext.cs",
+              "RelativeToolTip": "RL.Data\\RLContext.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAD4vygAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:33:46.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Plan.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\Plan.cs",
+              "RelativeDocumentMoniker": "RL.Data\\DataModels\\Plan.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\Plan.cs",
+              "RelativeToolTip": "RL.Data\\DataModels\\Plan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:19:31.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddUserToPlanProcedureCommand.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\AddUserToPlanProcedureCommand.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\Commands\\AddUserToPlanProcedureCommand.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\AddUserToPlanProcedureCommand.cs",
+              "RelativeToolTip": "RL.Backend\\Commands\\AddUserToPlanProcedureCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:53:16.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddUserToPlanProcedureCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\Handlers\\Plans\\AddUserToPlanProcedureCommandHandler.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\Commands\\Handlers\\Plans\\AddUserToPlanProcedureCommandHandler.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\Handlers\\Plans\\AddUserToPlanProcedureCommandHandler.cs",
+              "RelativeToolTip": "RL.Backend\\Commands\\Handlers\\Plans\\AddUserToPlanProcedureCommandHandler.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwBkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:46:21.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlanProcedureController.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Controllers\\PlanProcedureController.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\Controllers\\PlanProcedureController.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Controllers\\PlanProcedureController.cs",
+              "RelativeToolTip": "RL.Backend\\Controllers\\PlanProcedureController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:25:12.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlanProcedure.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\PlanProcedure.cs",
+              "RelativeDocumentMoniker": "RL.Data\\DataModels\\PlanProcedure.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\PlanProcedure.cs",
+              "RelativeToolTip": "RL.Data\\DataModels\\PlanProcedure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:19:36.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Controllers\\UserController.cs",
+              "RelativeToolTip": "RL.Backend\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:36:02.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreatePlanCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\Handlers\\Plans\\CreatePlanCommandHandler.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\Commands\\Handlers\\Plans\\CreatePlanCommandHandler.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\Handlers\\Plans\\CreatePlanCommandHandler.cs",
+              "RelativeToolTip": "RL.Backend\\Commands\\Handlers\\Plans\\CreatePlanCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:19:14.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20221104223822_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.cs",
+              "RelativeDocumentMoniker": "RL.Data\\Migrations\\20221104223822_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.cs",
+              "RelativeToolTip": "RL.Data\\Migrations\\20221104223822_InitialCreate.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:20:44.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20221104223822_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\AppData\\Local\\SourceServer\\bf0d889fbdd18bb7f531b3022eddd58e54c87892647e70bd3898c3830b53e581\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\SourceServer\\bf0d889fbdd18bb7f531b3022eddd58e54c87892647e70bd3898c3830b53e581\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\javij\\AppData\\Local\\SourceServer\\bf0d889fbdd18bb7f531b3022eddd58e54c87892647e70bd3898c3830b53e581\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\SourceServer\\bf0d889fbdd18bb7f531b3022eddd58e54c87892647e70bd3898c3830b53e581\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T12:59:39.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250927130442_InitialCreates.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\Migrations\\20250927130442_InitialCreates.cs",
+              "RelativeDocumentMoniker": "RL.Data\\Migrations\\20250927130442_InitialCreates.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\Migrations\\20250927130442_InitialCreates.cs",
+              "RelativeToolTip": "RL.Data\\Migrations\\20250927130442_InitialCreates.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T13:04:51.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20221104223822_InitialCreate.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\AppData\\Local\\SourceServer\\2cdd3751fd0be53195dd205842ecc475a8f5a4afd9eb8d881112754bf1ba82d9\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\SourceServer\\2cdd3751fd0be53195dd205842ecc475a8f5a4afd9eb8d881112754bf1ba82d9\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.Designer.cs",
+              "ToolTip": "C:\\Users\\javij\\AppData\\Local\\SourceServer\\2cdd3751fd0be53195dd205842ecc475a8f5a4afd9eb8d881112754bf1ba82d9\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.Designer.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\SourceServer\\2cdd3751fd0be53195dd205842ecc475a8f5a4afd9eb8d881112754bf1ba82d9\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T13:00:12.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserPlanProcedure.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\UserPlanProcedure.cs",
+              "RelativeDocumentMoniker": "RL.Data\\DataModels\\UserPlanProcedure.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\UserPlanProcedure.cs",
+              "RelativeToolTip": "RL.Data\\DataModels\\UserPlanProcedure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:41:05.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddProcedureToPlanCommand.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\AddProcedureToPlanCommand.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\Commands\\AddProcedureToPlanCommand.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\AddProcedureToPlanCommand.cs",
+              "RelativeToolTip": "RL.Backend\\Commands\\AddProcedureToPlanCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:18:56.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreatePlanCommand.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\CreatePlanCommand.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\Commands\\CreatePlanCommand.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\Commands\\CreatePlanCommand.cs",
+              "RelativeToolTip": "RL.Backend\\Commands\\CreatePlanCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:21:43.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\User.cs",
+              "RelativeDocumentMoniker": "RL.Data\\DataModels\\User.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\User.cs",
+              "RelativeToolTip": "RL.Data\\DataModels\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:19:40.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Procedure.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\Procedure.cs",
+              "RelativeDocumentMoniker": "RL.Data\\DataModels\\Procedure.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\Procedure.cs",
+              "RelativeToolTip": "RL.Data\\DataModels\\Procedure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:19:38.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IChangeTrackable.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\Common\\IChangeTrackable.cs",
+              "RelativeDocumentMoniker": "RL.Data\\DataModels\\Common\\IChangeTrackable.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\DataModels\\Common\\IChangeTrackable.cs",
+              "RelativeToolTip": "RL.Data\\DataModels\\Common\\IChangeTrackable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:40:42.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DbContextHelper.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend.UnitTests\\DbContextHelper.cs",
+              "RelativeDocumentMoniker": "RL.Backend.UnitTests\\DbContextHelper.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend.UnitTests\\DbContextHelper.cs",
+              "RelativeToolTip": "RL.Backend.UnitTests\\DbContextHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:33:18.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20221104223822_InitialCreate.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "RL.Data\\Migrations\\20221104223822_InitialCreate.Designer.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\Migrations\\20221104223822_InitialCreate.Designer.cs",
+              "RelativeToolTip": "RL.Data\\Migrations\\20221104223822_InitialCreate.Designer.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:33:27.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RLContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\Migrations\\RLContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "RL.Data\\Migrations\\RLContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\Migrations\\RLContextModelSnapshot.cs",
+              "RelativeToolTip": "RL.Data\\Migrations\\RLContextModelSnapshot.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:33:38.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "migrations.md",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\migrations.md",
+              "RelativeDocumentMoniker": "RL.Data\\migrations.md",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\migrations.md",
+              "RelativeToolTip": "RL.Data\\migrations.md",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwBUAAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-09-27T11:33:44.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProcedureSeedData.csv",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\ProcedureSeedData.csv",
+              "RelativeDocumentMoniker": "RL.Data\\ProcedureSeedData.csv",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\ProcedureSeedData.csv",
+              "RelativeToolTip": "RL.Data\\ProcedureSeedData.csv",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2025-09-27T11:28:00.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EnableQueryFiler.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\EnableQueryFiler.cs",
+              "RelativeDocumentMoniker": "RL.Backend\\EnableQueryFiler.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\EnableQueryFiler.cs",
+              "RelativeToolTip": "RL.Backend\\EnableQueryFiler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:23:48.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RL.Backend",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\RL.Backend.csproj",
+              "RelativeDocumentMoniker": "RL.Backend\\RL.Backend.csproj",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Backend\\RL.Backend.csproj",
+              "RelativeToolTip": "RL.Backend\\RL.Backend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-27T09:49:48.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20230324214703_InsertProcedures.cs",
+              "DocumentMoniker": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\Migrations\\20230324214703_InsertProcedures.cs",
+              "RelativeDocumentMoniker": "RL.Data\\Migrations\\20230324214703_InsertProcedures.cs",
+              "ToolTip": "C:\\Users\\javij\\OEC Assignment\\se-assignment\\Interview\\RL.Data\\Migrations\\20230324214703_InsertProcedures.cs",
+              "RelativeToolTip": "RL.Data\\Migrations\\20230324214703_InsertProcedures.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwBAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T09:32:14.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
